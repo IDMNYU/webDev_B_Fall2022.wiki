@@ -1,3 +1,3 @@
 
 Class participants:
-* Rebecca 📦
+* Rebecca 📦 - [my site](http://www.google.com)
