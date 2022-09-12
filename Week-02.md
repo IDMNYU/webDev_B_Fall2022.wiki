@@ -8,6 +8,7 @@
 ##### Assignment
 * Reading:  
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
+* Create a web page that responds to the reading. Must include text and image. 
 
 
 ##### Thursday September 8
