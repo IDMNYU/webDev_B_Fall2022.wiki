@@ -1,5 +1,8 @@
 ##### Monday September 12
-* What is the web?
+* Intro to [Unix + the Command Line ]
+  * In Class Exercise: Learning Unix - Help the Zoo Keepers!
+* Intro to < HTML > - txt + image
+
 
 
 ##### Assignment
@@ -7,10 +10,7 @@
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
 
 
-
 ##### Thursday September 8
-* Intro to [Unix + the Command Line ]
-  * In Class Exercise: Learning Unix - Help the Zoo Keepers!
-* Intro to < HTML > - txt + image
+* What is the web?
 
-###### As We May Think Responses
+###### As We May Think Responses:
