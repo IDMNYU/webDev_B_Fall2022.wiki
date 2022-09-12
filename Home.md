@@ -11,3 +11,4 @@ Class participants:
 * Suda
 * Iryn 🦕
 * Kaya 🐧
+* Judith 🧸
