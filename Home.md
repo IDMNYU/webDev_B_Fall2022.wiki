@@ -10,3 +10,4 @@ Class participants:
 * Sarah 🐣
 * Suda
 * Iryn 🦕
+* Kaya 🐧
