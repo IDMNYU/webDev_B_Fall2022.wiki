@@ -4,3 +4,4 @@ Class participants:
 * Catherine ∞
 * Lizzie 🐇
 * Tiya 🦷
+* Aislynn 🥶
