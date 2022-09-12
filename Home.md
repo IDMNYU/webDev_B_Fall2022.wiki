@@ -5,3 +5,4 @@ Class participants:
 * Lizzie 🐇
 * Tiya 🦷
 * Aislynn 🥶
+* Kiara 🪲
