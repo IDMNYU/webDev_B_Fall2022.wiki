@@ -2,3 +2,4 @@
 Class participants:
 * Rebecca 📦 - [my site](http://www.google.com)
 * Catherine ∞
+* Lizzie 🐇
