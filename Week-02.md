@@ -16,4 +16,4 @@
 
 ###### As We May Think Responses:
 * rebecca - [my great response](https://twitter.com/rebeccaleopold/status/1569344923974893568/photo/2)
-* Gian - Reflection on: As We May Think (https://www.instagram.com/p/CZbBvMaAykb/?utm_source=ig_web_copy_link)
+* Gian - [Reflection on: As We May Think] (https://www.instagram.com/p/CZbBvMaAykb/?utm_source=ig_web_copy_link)
