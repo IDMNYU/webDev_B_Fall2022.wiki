@@ -12,3 +12,4 @@ Class participants:
 * Iryn 🦖
 * Kaya 🐧
 * Judith 🧸
+* Ashley :octocat:
