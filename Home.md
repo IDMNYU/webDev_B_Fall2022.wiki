@@ -9,6 +9,6 @@ Class participants:
 * Micah 🦝
 * Sarah 🐣
 * Suda 🐵 
-* Iryn 🦕
+* Iryn 🦖
 * Kaya 🐧
 * Judith 🧸
