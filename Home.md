@@ -8,3 +8,4 @@ Class participants:
 * Kiara 🪲
 * Micah 🦝
 * Sarah 🐣
+* Suda
