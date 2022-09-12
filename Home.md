@@ -13,3 +13,4 @@ Class participants:
 * Kaya 🐧
 * Judith 🧸
 * Ashley :octocat:
+* Gian 👩‍🎤
