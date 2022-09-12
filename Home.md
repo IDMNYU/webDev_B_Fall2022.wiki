@@ -7,3 +7,4 @@ Class participants:
 * Aislynn 🥶
 * Kiara 🪲
 * Micah 🦝
+* Sarah 🐣
