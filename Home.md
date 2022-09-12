@@ -6,3 +6,4 @@ Class participants:
 * Tiya 🦷
 * Aislynn 🥶
 * Kiara 🪲
+* Micah 🦝
