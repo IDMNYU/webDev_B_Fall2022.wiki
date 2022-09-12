@@ -8,7 +8,7 @@ Class participants:
 * Kiara 🪲
 * Micah 🦝
 * Sarah 🐣
-* Suda
+* Suda 🐵 
 * Iryn 🦕
 * Kaya 🐧
 * Judith 🧸
