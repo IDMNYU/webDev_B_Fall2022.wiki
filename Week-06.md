@@ -1,0 +1,12 @@
+##### Monday October 10
+* No classes - NYU closed
+
+##### Tuesday October 11
+* NYU runs on a monday scheudle!
+
+##### Assignment for Wednesday
+
+
+##### Wednesday October 12
+
+
