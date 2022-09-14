@@ -22,6 +22,7 @@
 * Tiya - [Reflection](https://drive.google.com/drive/folders/1Gn4wPcJcGVrBF0-Zegrm76iNuCGWomkB?usp=sharing)
 * Robert - [Response](https://drive.google.com/drive/folders/1VUoLCopHNs4EYB-eIPsRNxGUlVlXwTjO?usp=sharing)
 * Ashley - [Reflection](https://docs.google.com/document/d/1AfDdpMmomdQchqx-8AUjPtTku9yYgkasjLJKhlZunig/edit?usp=sharing)
+* Kiara - [Response](https://at.tumblr.com/jaded-mushroom/web-dev-assignment-1-theres-supposed-to-be-a-pic/s7zoqoeqao7w)
 
 
 ##### Wednesday September 14 
