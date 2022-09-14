@@ -21,6 +21,7 @@
 * Judith - [Reflection](https://drive.google.com/drive/folders/1FjuxaREg7pH_n7LaBA2eZglcR0odZGAo?usp=sharing)
 * Tiya - [Reflection](https://drive.google.com/drive/folders/1Gn4wPcJcGVrBF0-Zegrm76iNuCGWomkB?usp=sharing)
 * Robert - [Response](https://drive.google.com/drive/folders/1VUoLCopHNs4EYB-eIPsRNxGUlVlXwTjO?usp=sharing)
+* Ashley - [Reflection](https://docs.google.com/document/d/1AfDdpMmomdQchqx-8AUjPtTku9yYgkasjLJKhlZunig/edit?usp=sharing)
 
 
 ##### Wednesday September 14 
