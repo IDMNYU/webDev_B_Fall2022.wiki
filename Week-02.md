@@ -18,6 +18,7 @@
 * Katrina - [Response](https://drive.google.com/drive/folders/1DC86v9c2D2dI6DDRErRrnOZaSLLrPa5A?usp=sharing)
 * Aislynn - [Reflection](https://drive.google.com/drive/folders/1c2rZM1sQhFSF9q7ILs4vq66NBeP1Jf6V)
 * Sarah - [Reflection](https://twitter.com/tup99600203/status/1569902518418960384?s=46&t=9LlvK7ik4uQ6oBHh9zICnA)
+* Judith - [Reflection](https://drive.google.com/drive/folders/1FjuxaREg7pH_n7LaBA2eZglcR0odZGAo?usp=sharing)
 
 
 ##### Wednesday September 14 
