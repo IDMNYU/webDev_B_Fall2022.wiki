@@ -15,3 +15,4 @@ Class participants:
 * Ashley :octocat:
 * Gian 👩‍🎤
 * Katrina 🪐
+* Riola 💌
