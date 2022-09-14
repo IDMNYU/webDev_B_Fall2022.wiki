@@ -24,7 +24,7 @@
 * Ashley - [Reflection](https://docs.google.com/document/d/1AfDdpMmomdQchqx-8AUjPtTku9yYgkasjLJKhlZunig/edit?usp=sharing)
 * Kiara - [Response](https://at.tumblr.com/jaded-mushroom/web-dev-assignment-1-theres-supposed-to-be-a-pic/s7zoqoeqao7w)
 * Daniel - [Response](https://drive.google.com/drive/folders/1vKdh2VckkSUd9_zq-6TEvrxY0EvUpIIo)
-* Riola - [Response] (https://drive.google.com/drive/u/0/folders/1cmbC028VhE4-kZ_uOk3yOIT8EU3XYCRw)
+* Riola - [Response](https://drive.google.com/drive/u/0/folders/1cmbC028VhE4-kZ_uOk3yOIT8EU3XYCRw)
 ##### Wednesday September 14 
 * Discuss Bush reading + response sites
 * Git, Github + Github pages
