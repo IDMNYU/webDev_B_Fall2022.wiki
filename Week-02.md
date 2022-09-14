@@ -14,6 +14,7 @@
 * Gian - [Reflection on: As We May Think](https://www.instagram.com/p/CZbBvMaAykb/?utm_source=ig_web_copy_link)
 * lizzie - [my reflection](https://www.tumblr.com/weeklybunnyzines/695327788654280704/hi-back-with-my-web-dev-assignment-1-instead-of?source=share)
 * Micah - [Reflection](https://drive.google.com/drive/folders/1YJuEw-GCWcy9b45qARRG8pEb4y7MAAKA?usp=sharing)
+* Catherine - [Reflection](https://drive.google.com/drive/folders/19F6k4be4bUOIIVl0YClVXf9gVyiWjt9r?usp=sharing)
 
 ##### Wednesday September 14 
 * Discuss Bush reading + response sites
