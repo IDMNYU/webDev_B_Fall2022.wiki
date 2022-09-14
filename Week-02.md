@@ -16,6 +16,8 @@
 * Micah - [Reflection](https://drive.google.com/drive/folders/1YJuEw-GCWcy9b45qARRG8pEb4y7MAAKA?usp=sharing)
 * Catherine - [Reflection](https://drive.google.com/drive/folders/19F6k4be4bUOIIVl0YClVXf9gVyiWjt9r?usp=sharing)
 * Katrina - [Response](https://drive.google.com/drive/folders/1DC86v9c2D2dI6DDRErRrnOZaSLLrPa5A?usp=sharing)
+* Aislynn - [Reflection](https://drive.google.com/drive/folders/1c2rZM1sQhFSF9q7ILs4vq66NBeP1Jf6V)
+
 
 ##### Wednesday September 14 
 * Discuss Bush reading + response sites
@@ -25,7 +27,7 @@
 * Discord Invite link:[https://discord.gg/fkETHPT8](https://discord.gg/fkETHPT8)
 * Finish setting up your Github pages site. Remember you will use this to maintain your assignments and keep them organized. For an example file path structure see my sample repo here: [http://rebleo.github.io](http://rebleo.github.io)
 * Reading:
-About 1 hour and 45 minutes. Be prepared to make a website response to the "reading" for Wenesdays class.
+About 1 hour and 45 minutes. Be prepared to make a website response to the "reading" for Wednesdays class.
   * episode 1: https://www.youtube.com/watch?v=0pDE4VX_9Kk
   * episode 2: https://www.youtube.com/watch?v=m1GI8mNU5Sg 
   * episode 3: https://www.youtube.com/watch?v=Z7wi8jd7aC4
