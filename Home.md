@@ -16,4 +16,4 @@ Class participants:
 * Gian 👩‍🎤
 * Katrina 🪐
 * Riola 🧃
-* Miguel 🐳 - there may be some technical difficulties I'm trying to solve but try and see if you can click it ?[mi página web]
+* Miguel 🐳 - there may be some technical difficulties I'm trying to solve but try and see if you can click it ? [mi página web](https://github.com/MMaldonado03/MMaldonado03.github.io/blob/main/Submission%20Hub.html)
