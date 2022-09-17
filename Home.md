@@ -16,3 +16,4 @@ Class participants:
 * Gian 👩‍🎤
 * Katrina 🪐
 * Riola 🧃
+* Miguel 🇵🇷 🐳 
