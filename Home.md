@@ -16,4 +16,4 @@ Class participants:
 * Gian 👩‍🎤
 * Katrina 🪐
 * Riola 🧃
-* Miguel 🐳 - [mi página web](file:///C:/Users/migue/Documents/NYU%20Fall%202022/Intro%20to%20Web%20Development/MMaldonado03.github.io/Submission%20Hub.html)
+* Miguel 🐳 - there may be some technical difficulties I'm trying to solve but try and see if you can click it ?[mi página web]
