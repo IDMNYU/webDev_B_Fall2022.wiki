@@ -1,6 +1,7 @@
 ##### Monday September 19
-* Intro to Ways of Seeing
+* Review Github + Github Pages
 * Semantic HTML
+* Intro to Ways of Seeing
 
 
 ##### Assignment for Wednesday
