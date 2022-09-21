@@ -12,7 +12,7 @@ Class participants:
 * Iryn 🦖
 * Kaya 🐧 - [my site](http://Shugo0016.github.io)
 * Judith 🧸
-* Ashley :octocat:
+* Ashley :octocat: - [my site](https://vaniita.github.io)
 * Gian 👩‍🎤
 * Katrina 🪐- [my site](https://katkrystal.github.io/)
 * Riola 🧃 - [my site](https://ri0la.github.io./)
