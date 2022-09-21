@@ -6,9 +6,14 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
   * episode 3: https://www.youtube.com/watch?v=Z7wi8jd7aC4
   * episode 4: https://www.youtube.com/watch?v=5jTUebm73IY
 
+###### Week 03 [resources + code](https://github.com/IDMNYU/webDev_B_Fall2022/tree/main/Week03)
 ##### Wednesday September 21
 * Review Github + Github Pages
 * Semantic HTML
 * Intro to Ways of Seeing
 
+##### Assignment:
+Craft a response to the Berger “text.” This shouldn’t be a “written” response. With the bit of HTML you now know - using image, text (or sound or video) and hyperlinks to create a “poster” for your interpretation of Ways of Seeing. If you’ve done any web programming before including CSS - show us what you know. And most importantly: be creative! Post a link to by your name [below]
+
+###### Ways of Seeing Response Sites:
 
