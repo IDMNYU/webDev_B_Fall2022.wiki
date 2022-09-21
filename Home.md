@@ -3,7 +3,7 @@ Class participants:
 * Rebecca 📦 - [my site](http://www.google.com)
 * Ziqian ∞ - [my site](https://ziqian-zhang.github.io/)
 * Lizzie 🐇
-* Tiya 🦷
+* Tiya 🦷 - [my site](https://helloteeyah.github.io)
 * Aislynn 🥶
 * Kiara 🪲
 * Micah 🦝
