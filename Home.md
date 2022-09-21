@@ -7,7 +7,7 @@ Class participants:
 * Aislynn 🥶
 * Kiara 🪲
 * Micah 🦝
-* Sarah 🐣
+* Sarah 🐣 - [my site](file:///Users/sarahsun/Desktop/WebDev/ys4136.github.io/index.html)
 * Suda 🐵 
 * Iryn 🦖
 * Kaya 🐧 - [my site](http://Shugo0016.github.io)
