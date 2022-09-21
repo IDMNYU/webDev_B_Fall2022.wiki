@@ -17,3 +17,4 @@ Class participants:
 * Katrina 🪐- [my site](https://katkrystal.github.io/)
 * Riola 🧃
 * Miguel 🐳 - there may be some technical difficulties I'm trying to solve but try and see if you can click it ? [mi página web](https://github.com/MMaldonado03/MMaldonado03.github.io/blob/main/Submission%20Hub.html)
+* Daniel https://github.com/DanielJiang-blog/Daniel-Jiang-s-github-page/blob/main/README.md
