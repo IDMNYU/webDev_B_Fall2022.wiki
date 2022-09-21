@@ -9,7 +9,7 @@ Class participants:
 * Micah 🦝 - [my site](http://mr5354.github.io)
 * Sarah 🐣 
 * Suda 🐵 
-* Iryn 🦖 [my site] (https://irynabidel.github.io/)
+* Iryn 🦖 [my site](https://irynabidel.github.io/)
 * Kaya 🐧 - [my site](http://Shugo0016.github.io)
 * Judith 🧸
 * Ashley :octocat: - [my site](https://vaniita.github.io)
