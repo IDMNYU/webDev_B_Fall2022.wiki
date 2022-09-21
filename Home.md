@@ -4,7 +4,7 @@ Class participants:
 * Ziqian ∞ - [my site](https://ziqian-zhang.github.io/)
 * Lizzie 🐇 -[my site](https://lizziejengland.github.io/)
 * Tiya 🦷 - [my site](https://helloteeyah.github.io)
-* Aislynn 🥶
+* Aislynn 🥶 -[my site](https://aislynnli.github.io/frontPage)
 * Kiara 🪲
 * Micah 🦝
 * Sarah 🐣 
