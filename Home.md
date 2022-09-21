@@ -10,7 +10,7 @@ Class participants:
 * Sarah 🐣
 * Suda 🐵 
 * Iryn 🦖
-* Kaya 🐧
+* Kaya 🐧 - [my site](http://Shugo0016.github.io)
 * Judith 🧸
 * Ashley :octocat:
 * Gian 👩‍🎤
