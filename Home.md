@@ -15,6 +15,6 @@ Class participants:
 * Ashley :octocat: - [my site](https://vaniita.github.io)
 * Gian 👩‍🎤
 * Katrina 🪐- [my site](https://katkrystal.github.io/)
-* Riola 🧃  <a href="https://ri0la.github.io./" target="_blank">my site</a>
+* Riola 🧃 - <a href="https://ri0la.github.io./" target="_blank">my site</a>
 * Miguel 🐳 - there may be some technical difficulties I'm trying to solve but try and see if you can click it ? [mi página web](https://github.com/MMaldonado03/MMaldonado03.github.io/blob/main/Submission%20Hub.html)
 * Daniel  📦 - [my site](https://github.com/DanielJiang-blog/Daniel-Jiang-s-github-page/blob/main/README.md)
