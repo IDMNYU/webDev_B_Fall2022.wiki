@@ -13,7 +13,7 @@ Class participants:
 * Kaya 🐧 - [my site](http://Shugo0016.github.io)
 * Judith 🧸
 * Ashley :octocat: - [my site](https://vaniita.github.io)
-* Gian 👩‍🎤
+* Gian 👩‍🎤 - [my site](https://gianmp22.github.io/)
 * Katrina 🪐- [my site](https://katkrystal.github.io/)
 * Riola 🧃 - [my site](https://ri0la.github.io/)
 * Miguel 🐳 - there may be some technical difficulties I'm trying to solve but try and see if you can click it ? [mi página web](https://github.com/MMaldonado03/MMaldonado03.github.io/blob/main/Submission%20Hub.html)
