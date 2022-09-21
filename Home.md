@@ -6,7 +6,7 @@ Class participants:
 * Tiya 🦷 - [my site](https://helloteeyah.github.io)
 * Aislynn 🥶 -[my site](https://aislynnli.github.io/frontPage)
 * Kiara 🪲
-* Micah 🦝
+* Micah 🦝 - [my site](http://mr5354.github.io)
 * Sarah 🐣 
 * Suda 🐵 
 * Iryn 🦖
