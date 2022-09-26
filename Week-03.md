@@ -25,3 +25,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Aislynn - [Ways of Seeing](https://aislynnli.github.io/week02/week2.html)
 * Kaya - [Ways Of Seeing](https://shugo0016.github.io/Intro_To_WebDev/Week%2003/)
 * Robert - [Ways of Seeing Site](https://ryq201.github.io/subpages/hw_9_21.html)
+* Judith - [Ways of Seeing](https://jjp9080.github.io/week02.html)
