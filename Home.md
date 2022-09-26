@@ -16,6 +16,6 @@ Class participants:
 * Gian 👩‍🎤 - [my site](https://gianmp22.github.io/)
 * Katrina 🪐- [my site](https://katkrystal.github.io/)
 * Riola 🧃 - [my site](https://ri0la.github.io/)
-* Miguel 🐳 - there may be some technical difficulties I'm trying to solve but try and see if you can click it ? [mi página web](https://github.com/MMaldonado03/MMaldonado03.github.io/blob/main/Submission%20Hub.html)
+* Miguel 🐳 - [mi página web](https://mmaldonado03.github.io/Submission%20Hub.html)
 * Daniel  📦 - [my site](https://danieljiang-blog.github.io/Daniel-Jiang-s-github-page/)
 * Robert 🐐 - [my site](https://ryq201.github.io/)
