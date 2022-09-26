@@ -8,14 +8,13 @@
 
 
 ##### Wednesday September 28
-##### Tuesday September 27
 * Group Annotate - Personal Effects - Solmaz Sharif
 * intro to Response CSS
-
 
 ##### Assignment for Monday
 Create a response site to the Sharif reading. How can you use txt, image, position, hyperlinks and basic interaction ([hover](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover), [linking properties](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text/Styling_links), [the details](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details) or [time + date](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/datetime-local) tag, etc) to create a thoughtful, contemporary design. Imagine Sharif is your client, you can use "content" from her poem but you need not take the whole thing! Pick out moments that speak to you + design around them. 
   1. please sketch up a quick wireframe of yr idea before you begin coding. 
   2. post a link of yr wireframe + site below for class on Thursday.
 
+##### Solmaz Sharif responses
 
