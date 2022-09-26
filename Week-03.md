@@ -26,3 +26,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Kaya - [Ways Of Seeing](https://shugo0016.github.io/Intro_To_WebDev/Week%2003/)
 * Robert - [Ways of Seeing Site](https://ryq201.github.io/subpages/hw_9_21.html)
 * Ziqian - [Ways of Seeing](https://ziqian-zhang.github.io/week03/week03.html)
+* Judith - [Ways of Seeing](https://jjp9080.github.io/week02.html)
