@@ -18,7 +18,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 ###### Ways of Seeing Response Sites:
 * Gian - [Ways of Seeing Poster](https://gianmp22.github.io/WaysOfSeeing.html) //browser window might need to be resized to match the retro tv image in order to get the desired experience.
 * Micah - [Ways of Seeing Site](https://mr5354.github.io/ways_of_seeing/index.html)
-* Riola - [Ways of Seeing Site](https://ri0la.github.io/week03/index.html)image on site contains nudity*
+* Riola - [Ways of Seeing Site](https://ri0la.github.io/week03/index.html) image on site contains nudity*
 * Tiya - [Ways of Seeing Site](https://helloteeyah.github.io/week3/index.html)
 * Sarah - [Ways of Seeing](https://ys4136.github.io/week02/wosresponse/index.html)
 * Lizzie - [Ways of Seeing Site, some technical difficulties(file:///Users/lizzieengland/Desktop/webdev/lizziejengland.github.io/assignment.html)
