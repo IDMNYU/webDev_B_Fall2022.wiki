@@ -22,3 +22,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Tiya - [Ways of Seeing Site](https://helloteeyah.github.io/week3/index.html)
 * Sarah - [Ways of Seeing](https://ys4136.github.io/week02/wosresponse/index.html)
 * Lizzie - [Ways of Seeing Site, some technical difficulties(file:///Users/lizzieengland/Desktop/webdev/lizziejengland.github.io/assignment.html)
+* Robert - [Ways of Seeing Site](https://ryq201.github.io/subpages/hw_9_21.html)
