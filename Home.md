@@ -11,7 +11,7 @@ Class participants:
 * Suda 🐵 
 * Iryn 🦖 [my site](https://irynabidel.github.io/)
 * Kaya 🐧 - [my site](http://Shugo0016.github.io)
-* Judith 🧸
+* Judith 🧸 - [my site](https://jjp9080.github.io/)
 * Ashley :octocat: - [my site](https://vaniita.github.io)
 * Gian 👩‍🎤 - [my site](https://gianmp22.github.io/)
 * Katrina 🪐- [my site](https://katkrystal.github.io/)
