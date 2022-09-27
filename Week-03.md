@@ -29,4 +29,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Judith - [Ways of Seeing](https://jjp9080.github.io/week02.html)
 * Kiara - [Ways of Seeing](https://kiarajl.github.io/index2.html)
 * Iryn -[Ways of Seeing](https://irynabidel.github.io/WaysofSeeing/WaysofSeeing.html)
-* Daniel 
+* Daniel -
