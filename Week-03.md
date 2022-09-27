@@ -28,4 +28,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Ziqian - [Ways of Seeing](https://ziqian-zhang.github.io/week03/week03.html)
 * Judith - [Ways of Seeing](https://jjp9080.github.io/week02.html)
 * Kiara - [Ways of Seeing](https://kiarajl.github.io/index2.html)
-* Iryn -[Ways of Seeing] (https://irynabidel.github.io/AsWeMayThink/AsWeMayThink.html)
+* Iryn -[Ways of Seeing](https://irynabidel.github.io/AsWeMayThink/AsWeMayThink.html)
