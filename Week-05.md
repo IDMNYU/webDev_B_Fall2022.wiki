@@ -1,5 +1,10 @@
 ##### Monday October 3
-* Discuss Sharif responses
+* discuss personal effects response sites. 
+* responsive grids
+* Intro to [On Photography](http://www.lab404.com/3741/readings/sontag.pdf)
+
+##### Assignment
+* [grid garden](https://cssgridgarden.com/)
 
 
 ##### Assignment for Wednesday
