@@ -12,7 +12,7 @@
 * [Diane Arbus Exhibition](https://www.davidzwirner.com/exhibitions/2022/cataclysm-the-1972-diane-arbus-retrospective-revisited)
 
 ###### [On Photography](http://www.lab404.com/3741/readings/sontag.pdf) Resources
-* [artists etc. referenced](https://github.com/IDMNYU/webDev_C_Fall2022/blob/main/week05/code/sontag.html)
+* [artists etc. referenced](https://github.com/IDMNYU/webDev_B_Fall2022/tree/main/week06/code)
 * [above code live](https://rebleo.github.io/nyu/2022/sontag/)
 
 
