@@ -2,9 +2,11 @@
 * No classes - NYU closed
 
 ##### Tuesday October 11
-* NYU runs on a monday scheudle!
+* NYU runs on a monday schedule!*
+** no class - use today to work with your partners on your sontag response site. 
 
 ##### Assignment for Wednesday
+* With your partners and using flex and grid display. Create a response to your 
 
 
 ##### Wednesday October 12
