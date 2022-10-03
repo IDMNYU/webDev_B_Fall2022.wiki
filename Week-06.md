@@ -14,3 +14,4 @@
 * Riola, Lizzie, Kiara: Melancholy Objects
 * Kaya, Robert: Image World
 * Judith, Sarah, Katrina: The heroism of vision
+* Ashley, Micah: Photographic Evangels
