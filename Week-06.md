@@ -15,3 +15,4 @@
 * Kaya, Robert: Image World
 * Judith, Sarah, Katrina: The heroism of vision
 * Ashley, Micah: Photographic Evangels
+* Aislynn, Catherine, Tiya: America, Seen Through Photographs, Darkly
