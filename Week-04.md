@@ -25,3 +25,4 @@ Create a response site to the Sharif reading. How can you use txt, image, positi
 * Catherine - [Personal Effects](https://ziqian-zhang.github.io/week04/week04.html)
 * Micah - [Personal Effects](https://mr5354.github.io/personal_effects/index.html)
 * Lizzie - [Personal Effects](https://lizziejengland.github.io/week4/index.html)
+* Riola - [Personal Effects](https://ri0la.github.io./week04/index.html)
