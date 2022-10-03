@@ -21,4 +21,4 @@ Create a response site to the Sharif reading. How can you use txt, image, positi
 * Gian - [Ways of Seeing Poster](https://gianmp22.github.io/Sharif_Response_Site)
 * Miguel - [Ways of seeing](https://mmaldonado03.github.io/Week%204/Week%204.html) (I'm aware that the poster is messy, I had difficulty making it look how I imagined it)
 * Katrina - [Personal Effects](https://katkrystal.github.io/week04/)
-* Sarah - [Personal Effects Response] (https://ys4136.github.io/week05/index.html)
+* Sarah - [Personal Effects Response](https://ys4136.github.io/week05/index.html)
