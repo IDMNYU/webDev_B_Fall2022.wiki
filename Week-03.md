@@ -31,3 +31,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Iryn -[Ways of Seeing](https://irynabidel.github.io/WaysofSeeing/WaysofSeeing.html)
 * Daniel -[Ways of Seeing](http://127.0.0.1:5500/DanielJiang-blog.github.io/week02/index.html)
 * Katrina - [Ways of Seeing](https://katkrystal.github.io/week03/)
+* Ashley - [Ways of Seeing](https://vaniita.github.io/waysofseeingreflection.html)
