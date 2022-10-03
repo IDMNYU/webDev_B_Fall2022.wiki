@@ -10,3 +10,4 @@
 ##### Wednesday October 12
 
 
+* Gian, Xilun, Miguel: In Plato’s Cave
