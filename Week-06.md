@@ -11,3 +11,4 @@
 
 
 * Gian, Xilun, Miguel: In Plato’s Cave
+* Riola, Lizzie, Kiara: Melancholy Objects
