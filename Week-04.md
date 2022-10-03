@@ -18,3 +18,4 @@ Create a response site to the Sharif reading. How can you use txt, image, positi
 
 ##### Solmaz Sharif responses
 
+* Gian - [Ways of Seeing Poster](https://gianmp22.github.io/Sharif_Response_Site)
