@@ -29,6 +29,6 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Judith - [Ways of Seeing](https://jjp9080.github.io/week02.html)
 * Kiara - [Ways of Seeing](https://kiarajl.github.io/index2.html)
 * Iryn -[Ways of Seeing](https://irynabidel.github.io/WaysofSeeing/WaysofSeeing.html)
-* Daniel -[Ways of Seeing](http://127.0.0.1:5500/DanielJiang-blog.github.io/week02/index.html)
+* Daniel -[Ways of Seeing](http://127.0.0.1:5500/eee/index.html)
 * Katrina - [Ways of Seeing](https://katkrystal.github.io/week03/)
 * Ashley - [Ways of Seeing](https://vaniita.github.io/waysofseeingreflection.html)
