@@ -3,10 +3,8 @@
 
 ##### Tuesday October 11
 * NYU runs on a monday schedule!*
-* no class - use today to work with your partners on your sontag response site. Come to class wedensday prepared to discuss your chapter + response web site with the class. 
+* no class - use today to work with your partners on your sontag response site. Come to class Wednesday prepared to discuss your chapter + response web site with the class. 
 
-##### Assignment for Wednesday
-* With your partners and using flex and grid display. Create a response to your 
 
 
 ##### Wednesday October 12
