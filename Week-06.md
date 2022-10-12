@@ -12,7 +12,7 @@
 
 * Gian, Xilun, Miguel: [In Plato’s Cave](https://gianmp22.github.io/Sontag_Response_Site)
 * Riola, Lizzie, Kiara: Melancholy Objects
-* Kaya, Robert: [Image World] (https://ryq201.github.io/subpages/hw_10_12.html)
+* Kaya, Robert: [Image World](https://ryq201.github.io/subpages/hw_10_12.html)
 * Judith, Sarah, Katrina: The heroism of vision
 * Ashley, Micah: Photographic Evangels
 * Aislynn, Catherine, Tiya: America, Seen Through Photographs, Darkly
