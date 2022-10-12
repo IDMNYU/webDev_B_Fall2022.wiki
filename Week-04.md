@@ -32,3 +32,4 @@ Create a response site to the Sharif reading. How can you use txt, image, positi
 * Ashley - [Personal Effects](https://vaniita.github.io/personaleffectsreflection.html)
 * Kaya - [Personal Effects](https://shugo0016.github.io/Classes/Intro_To_WebDev/Week%2004/)
 * Kiara - [Personal Effects](https://kiarajl.github.io/index3.html)
+* Daniel - [sharif response]
