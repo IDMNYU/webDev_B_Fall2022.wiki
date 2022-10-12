@@ -10,7 +10,7 @@
 ##### Wednesday October 12
 
 
-* Gian, Xilun, Miguel: In Plato’s Cave
+* Gian, Xilun, Miguel: [In Plato’s Cave] (https://gianmp22.github.io/Sontag_Response_Site/)
 * Riola, Lizzie, Kiara: Melancholy Objects
 * Kaya, Robert: Image World
 * Judith, Sarah, Katrina: The heroism of vision
