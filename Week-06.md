@@ -15,4 +15,4 @@
 * Kaya, Robert: [Image World](https://ryq201.github.io/subpages/hw_10_12.html)
 * Judith, Sarah, Katrina: The heroism of vision
 * Ashley, Micah: Photographic Evangels
-* Aislynn, Catherine, Tiya: America, Seen Through Photographs, Darkly
+* Aislynn, Catherine, Tiya: [America, Seen Through Photographs, Darkly](https://aislynnli.github.io/week05/week5.html)
