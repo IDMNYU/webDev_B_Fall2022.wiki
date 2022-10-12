@@ -11,8 +11,8 @@
 
 
 * Gian, Xilun, Miguel: [In Plato’s Cave](https://gianmp22.github.io/Sontag_Response_Site)
-* Riola, Lizzie, Kiara: Melancholy Objects
+* Riola, Lizzie, Kiara: [Melancholy Objects](https://ri0la.github.io./week05/index.html)
 * Kaya, Robert: [Image World](https://ryq201.github.io/subpages/hw_10_12.html)
-* Judith, Sarah, Katrina: [The Heroism of Vision](https://katkrystal.github.io/week05/)
+* Judith, Sarah, Katrina: [The Heroism of Vision](https://github.com/KatKrystal/KatKrystal.github.io/week05/)
 * Ashley, Micah: [Photographic Evangels](https://mr5354.github.io/on_photography/index.html)
 * Aislynn, Catherine, Tiya: [America, Seen Through Photographs, Darkly](https://aislynnli.github.io/week05/week5.html)
