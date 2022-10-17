@@ -6,7 +6,7 @@
 * Sarah - [rotate](https://developer.mozilla.org/en-US/docs/Web/CSS/rotate),[rotate animation examples](https://weekendprojects.dev/posts/css-rotate-animations-examples/)
 * Micah - [@keyframes](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
 * Kaya - [CSS Tricks](https://css-tricks.com/almanac/properties/a/animation/)
-* Katrina - [Transitions, Position, and Timing](http://css3.bradshawenterprises.com/transitions/)
+* Katrina - [Transitions and Timing](http://css3.bradshawenterprises.com/transitions/)
 * Gian - [scale](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/scale)
 * Lizzie - [animation play state](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-play-state)
 * Kiara - [animation timing function](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)
