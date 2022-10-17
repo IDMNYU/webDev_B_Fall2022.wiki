@@ -11,6 +11,7 @@
 * Lizzie - [animation play state](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-play-state)
 * Kiara - [animation timing function](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)
 * Riola - [animation name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
+* Aislynn - [animation-iteration-count](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count)
 
 ##### Wednesday October 19
 Intro to net.art pair programming presentation project
