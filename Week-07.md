@@ -13,7 +13,7 @@
 * Riola - [animation name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
 * Aislynn - [animation-iteration-count](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count)
 * Catherine - [animation-duration](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration)
-* Tiya - [animation-timing-function](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)
+* Tiya - [animation-delay](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay)
 
 ##### Wednesday October 19
 Intro to net.art pair programming presentation project
