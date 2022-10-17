@@ -10,6 +10,7 @@
 * Gian - [scale](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/scale)
 * Lizzie - [animation play state](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-play-state)
 * Kiara - [animation timing function](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)
+* Riola - [animation name] (https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
 
 ##### Wednesday October 19
 Intro to net.art pair programming presentation project
