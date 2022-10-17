@@ -1,6 +1,7 @@
 ##### Monday October 17
 Animating w/ CSS
 
+
 ###### Class generated CSS Animation resources:
 
 
