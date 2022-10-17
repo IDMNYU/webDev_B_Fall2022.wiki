@@ -8,7 +8,7 @@
 * Kaya - [CSS Tricks](https://css-tricks.com/almanac/properties/)
 * Katrina - [Transitions, Position, and Timing](http://css3.bradshawenterprises.com/transitions/)
 * Gian - [scale](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/scale)
-* Lizzie - [animation play state] (https://developer.mozilla.org/en-US/docs/Web/CSS/animation-play-state)
+* Lizzie - [animation play state](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-play-state)
 
 ##### Wednesday October 19
 Intro to net.art pair programming presentation project
