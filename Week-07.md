@@ -5,6 +5,7 @@
 ###### Class generated CSS Animation resources:
 * Sarah - [rotate](https://developer.mozilla.org/en-US/docs/Web/CSS/rotate)<br>
 * Micah - [@keyframes](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
+* Kaya - [CSS Tricks](https://css-tricks.com/almanac/properties/)
 
 ##### Wednesday October 19
 Intro to net.art pair programming presentation project
