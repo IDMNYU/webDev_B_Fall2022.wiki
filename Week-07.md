@@ -3,6 +3,7 @@
 * Animation code studio
   * Exercise + Assignment: research a CSS animation property and values. Add a link to it below. Create a web page with animation using the code you researched and yr original design / concept.
 ###### Class generated CSS Animation resources:
+*Micah - [@keyframes](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
 
 
 ##### Wednesday October 19
