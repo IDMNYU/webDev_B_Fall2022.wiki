@@ -14,6 +14,7 @@
 * Aislynn - [animation-iteration-count](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count)
 * Catherine - [animation-duration](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration)
 * Tiya - [animation-delay](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay)
+* Judith - [animation-fill-mode](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-fill-mode)
 
 ##### Wednesday October 19
 Intro to net.art pair programming presentation project
