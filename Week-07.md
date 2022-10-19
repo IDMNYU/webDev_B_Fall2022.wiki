@@ -16,6 +16,7 @@
 * Tiya - [animation-delay](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay)
 * Judith - [animation-fill-mode](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-fill-mode)
 * Iryn - [animation-iteration-count](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count)
+* Miguel - [animation-direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 
 ##### Wednesday October 19
 Intro to net.art pair programming presentation project
