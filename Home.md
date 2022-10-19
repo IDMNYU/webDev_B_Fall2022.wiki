@@ -10,7 +10,7 @@ Class participants in alphabetical order by last name:
 * Miguel 🐳 - [mi página web](https://mmaldonado03.github.io/Submission%20Hub.html)
 * Gian 👩‍🎤 - [my site](https://gianmp22.github.io/)
 * Riola 🧃 - [my site](https://ri0la.github.io/)
-* Judith 🧸 - [my site](https://jjp9080.github.io/)
+* Judith 🧸 - [my site](https://github.com/jjp9080/jjp9080.github.io)
 * Kristoffer 
 * Robert 🐐 - [my site](https://ryq201.github.io/)
 * Katrina 🪐- [my site](https://katkrystal.github.io/)
