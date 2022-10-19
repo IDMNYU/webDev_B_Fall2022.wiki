@@ -3,7 +3,7 @@
 * Animation code studio
   * Exercise + Assignment: research a CSS animation property and values. Add a link to it below. Create a web page with animation using the code you researched and yr original design / concept.
 ###### Class generated CSS Animation resources:
-* Sarah - [rotate](https://developer.mozilla.org/en-US/docs/Web/CSS/rotate),[rotate animation examples](https://weekendprojects.dev/posts/css-rotate-animations-examples/)
+* Sarah - [rotate](https://developer.mozilla.org/en-US/docs/Web/CSS/rotate)
 * Micah - [@keyframes](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
 * Kaya - [CSS Tricks](https://css-tricks.com/almanac/properties/a/animation/)
 * Katrina - [Transitions and Timing](http://css3.bradshawenterprises.com/transitions/)
