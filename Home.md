@@ -11,7 +11,7 @@ Class participants in alphabetical order by last name:
 * Gian 👩‍🎤 - [my site](https://gianmp22.github.io/)
 * Riola 🧃 - [my site](https://ri0la.github.io/)
 * Judith 🧸 - [my site](https://jjp9080.github.io/)
-* Kristoffer 
+* Kristoffer - [my site] (https://KristofferGraae.github.io)
 * Robert 🐐 - [my site](https://ryq201.github.io/)
 * Katrina 🪐- [my site](https://katkrystal.github.io/)
 * Micah 🦝 - [my site](http://mr5354.github.io)
