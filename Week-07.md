@@ -14,7 +14,7 @@
 * Aislynn - [animation-iteration-count](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count)
 * Catherine - [animation-duration](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration)
 * Tiya - [animation-duration](https://www.w3schools.com/css/tryit.asp?filename=trycss3_animation2)
-* Judith - [animation-play-state](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-play-state)
+* Judith - [animation-fill-mode](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-fill-mode)
 * Iryn - [animation-iteration-count](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count)
 * Miguel - [animation-direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 
