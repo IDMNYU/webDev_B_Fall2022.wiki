@@ -32,4 +32,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Daniel -[Ways of Seeing](http://127.0.0.1:5500/week%205/index.html)
 * Katrina - [Ways of Seeing](https://katkrystal.github.io/week03/)
 * Ashley - [Ways of Seeing](https://vaniita.github.io/waysofseeingreflection.html)
-* Miguel - [Ways of seeing](https://mmaldonado03.github.io/Week%204/Week%204.html) (I'm aware that the poster is messy, I had difficulty making it look how I imagined it)
+* Miguel - [Ways of seeing]() 
