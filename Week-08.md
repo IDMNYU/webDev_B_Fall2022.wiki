@@ -1,6 +1,7 @@
 ##### Monday October 24
-net.art pair programming studio 
+* discuss css animation hw
+* intro to net.art pair programming presentation
+
 
 
 ##### Wednesday October 26
-net.art pair programming presentations
