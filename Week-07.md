@@ -26,3 +26,4 @@
 * Tiya - [animation](https://helloteeyah.github.io/week7/index.html)
 * Katrina - [Planet Animation](https://katkrystal.github.io/week06/)
 * Judith - [animation practice](https://jjp9080.github.io/week07/week07.html)
+*Riola - [Physics Animation](https://ri0la.github.io./week07/index.html)
