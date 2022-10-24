@@ -15,4 +15,4 @@ net.art studio time. No formal class. Feel free to use the classroom or IDM's fl
 * Kristoffer + Robert
 * Riola, Lizzie + Kiara 
 * Kaya, Gian + Daniel - [Velvet-Strike](https://anthology.rhizome.org/velvet-strike)
-* Miguel + Micah + Ashley
+* Miguel + Micah + Ashley - [StarryNight](https://anthology.rhizome.org/starrynight)
