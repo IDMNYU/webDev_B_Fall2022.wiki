@@ -19,4 +19,5 @@
 * Miguel - [animation-direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 
 ##### CSS animations!!
+* Sarah -[Animation practice](https://ys4136.github.io/week07/index.html)
 
