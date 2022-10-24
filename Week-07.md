@@ -23,6 +23,7 @@
 * Lizzie - [animation thing](https://lizziejengland.github.io/week7/index.html)
 * Micah - [Animation Practice](https://mr5354.github.io/css_animation_practice/index.html)
 * Gian - [Bat animation](https://gianmp22.github.io/CSS_Bat_Animation/)
+* Kaya - [CSS animation attempt](https://shugo0016.github.io/Classes/Intro_To_WebDev/Week%2007/)
 * Tiya - [animation](https://helloteeyah.github.io/week7/index.html)
 * Katrina - [Planet Animation](https://katkrystal.github.io/week06/)
 * Judith - [animation practice](https://jjp9080.github.io/week07/week07.html)
