@@ -22,4 +22,4 @@
 * Sarah -[Animation practice](https://ys4136.github.io/week07/index.html)
 * Lizzie - [animation thing](https://lizziejengland.github.io/week7/index.html)
 * Micah - [Animation Practice](https://mr5354.github.io/css_animation_practice/index.html)
-* Catherine - [CSS Animation](https://ziqian-zhang.github.io/week07/week07.html)
+* Kaya - [CSS animation attempt](https://shugo0016.github.io/Classes/Intro_To_WebDev/Week%2007/)
