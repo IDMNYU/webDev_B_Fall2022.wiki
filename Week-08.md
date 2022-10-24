@@ -7,7 +7,7 @@
 ##### Wednesday October 26
 net.art studio time. No formal class. Feel free to use the classroom or IDM's floor to work with yr partner. If you need to chat with me we can do so via Zoom. 
 
-#### Presentations will be on Monday October 31 (spoooooky 🫥) 🫠 🫡 😶‍🌫️ 😵‍💫 
+#### Presentations will be on Monday October 31 (spoooooky 🫥 🫠 🫡 😶‍🌫️ 😵‍💫 )
 ##### net.art projects + pairs
 * Katrina & Sarah - [I'm That Angel](https://anthology.rhizome.org/i-m-that-angel)
 * Catherine, Judith + Iryn - [Mobile Image](https://anthology.rhizome.org/mobile-image)
