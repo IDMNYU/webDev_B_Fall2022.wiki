@@ -10,9 +10,9 @@ net.art studio time. No formal class. Feel free to use the classroom or IDM's fl
 
 ##### net.art projects + pairs
 * Katrina & Sarah - [I'm That Angel](https://anthology.rhizome.org/i-m-that-angel)
-* Catherine, Judith + Iryn - [Mobile Image](https://anthology.rhizome.org/mobile-image)
+* Catherine, Judith + Iryn
 * Aislynn + Tiya - [form art](https://anthology.rhizome.org/form-art)
 * Kristoffer + Robert
 * Riola, Lizzie + Kiara 
-* Kaya, Gian + Daniel
+* Kaya, Gian + Daniel - [Velvet-Strike](https://anthology.rhizome.org/velvet-strike)
 * Miguel + Micah + Ashley
