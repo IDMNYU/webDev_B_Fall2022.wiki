@@ -1,4 +1,4 @@
-##### Monday October 31 🎃 
+##### Monday October 31 🎃 🥸
 * net.art presentations 
 
 ##### Wednesday November 2
