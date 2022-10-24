@@ -13,6 +13,6 @@ net.art studio time. No formal class. Feel free to use the classroom or IDM's fl
 * Catherine, Judith + Iryn - [Mobile Image](https://anthology.rhizome.org/mobile-image)
 * Aislynn + Tiya - [form art](https://anthology.rhizome.org/form-art)
 * Kristoffer + Robert
-* Riola, Lizzie + Kiara 
+* Riola, Lizzie + Kiara - [psycho nymph](https://anthology.rhizome.org/psycho-nymph-exile)
 * Kaya, Gian + Daniel - [Velvet-Strike](https://anthology.rhizome.org/velvet-strike)
 * Miguel + Micah + Ashley
