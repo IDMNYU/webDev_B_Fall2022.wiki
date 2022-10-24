@@ -20,4 +20,5 @@
 
 ##### CSS animations!!
 * Sarah -[Animation practice](https://ys4136.github.io/week07/index.html)
-* Micah - [CSS Practice](https://mr5354.github.io/css_animation_practice/index.html)
+* Lizzie - [animation thing](https://lizziejengland.github.io/week7/index.html)
+
