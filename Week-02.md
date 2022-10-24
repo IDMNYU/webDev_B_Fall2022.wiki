@@ -27,6 +27,7 @@
 * Riola - [Response](https://drive.google.com/drive/u/0/folders/1cmbC028VhE4-kZ_uOk3yOIT8EU3XYCRw)
 * Kaya - [Response](https://twitter.com/Shugo0016/status/1570053668799500293)
 * Iryn - [Response](https://irynabidel.github.io/AsWeMayThink/AsWeMayThink.html)
+* Miguel - [Response](https://drive.google.com/drive/folders/1suwFmTTQKAfEkX6j7Uk3gvL_hJBR4Su2?usp=sharing)
 ##### Wednesday September 14 
 * Discuss Bush reading + response sites
 * Git, Github + Github pages
