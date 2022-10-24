@@ -28,3 +28,4 @@
 * Judith - [animation practice](https://jjp9080.github.io/week07/week07.html)
 * Riola - [Physics Animation](https://ri0la.github.io./week07/index.html)
 * Aislynn - [animation practice](https://aislynnli.github.io/week06/animation.html)
+* Kiara - [animation](https://kiarajl.github.io/week7/index.html)
