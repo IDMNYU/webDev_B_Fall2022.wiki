@@ -31,3 +31,4 @@
 * Aislynn - [animation practice](https://aislynnli.github.io/week06/animation.html)
 * Kiara - [animation](https://kiarajl.github.io/week7/index.html)
 * Catherine - [CSS Animation](https://ziqian-zhang.github.io/week07/week07.html)
+* Kaya - [CSS animation attempt](https://shugo0016.github.io/Classes/Intro_To_WebDev/Week%2007/)
