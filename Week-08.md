@@ -5,3 +5,8 @@
 
 
 ##### Wednesday October 26
+net.art studio time. No formal class. Feel free to use the classroom or IDM's floor to work with yr partner. If you need to chat with me we can do so via Zoom.
+
+
+##### net.art projects + pairs
+*
