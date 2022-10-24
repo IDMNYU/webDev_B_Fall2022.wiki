@@ -17,6 +17,7 @@
 * Judith - [animation-fill-mode](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-fill-mode)
 * Iryn - [animation-iteration-count](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count)
 * Miguel - [animation-direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
+* Ashley - [animation-name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
 
 ##### CSS animations!!
 * Sarah -[Animation practice](https://ys4136.github.io/week07/index.html)
@@ -32,3 +33,4 @@
 * Kiara - [animation](https://kiarajl.github.io/week7/index.html)
 * Catherine - [CSS Animation](https://ziqian-zhang.github.io/week07/week07.html)
 * Kaya - [CSS animation attempt](https://shugo0016.github.io/Classes/Intro_To_WebDev/Week%2007/)
+* Ashley - [animation](https://vaniita.github.io/cssanimation.html)
