@@ -24,3 +24,4 @@
 * Micah - [Animation Practice](https://mr5354.github.io/css_animation_practice/index.html)
 * Gian - [Bat animation](https://gianmp22.github.io/CSS_Bat_Animation/)
 * Tiya - [animation](https://helloteeyah.github.io/week7/index.html)
+* Katrina - [Planet Animation](https://katkrystal.github.io/week06/)
