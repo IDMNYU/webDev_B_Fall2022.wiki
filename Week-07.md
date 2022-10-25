@@ -34,3 +34,4 @@
 * Catherine - [CSS Animation](https://ziqian-zhang.github.io/week07/week07.html)
 * Kaya - [CSS animation attempt](https://shugo0016.github.io/Classes/Intro_To_WebDev/Week%2007/)
 * Ashley - [animation](https://vaniita.github.io/cssanimation.html)
+* Iryn - [animation](https://github.com/irynabidel/irynabidel.github.io/blob/main/CSS%20Animation/CSS%20Animation.html)
