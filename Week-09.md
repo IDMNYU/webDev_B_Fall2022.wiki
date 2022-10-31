@@ -3,6 +3,7 @@
 * Velvet Strike Group (Gian and Kaya) - [Velvet Strike](https://shugo0016.github.io/Classes/Intro_To_WebDev/Week8/index.html)
 * Nine Eyes of Google Street View (Kristoffer and Robert) - [Nine Eyes](https://kristoffergraae.github.io/Sub%20pages/index.html)
 * I'm That Angel (Katrina and Sarah) - [Angel](https://katkrystal.github.io/week08/)
+* Mobile Image (Judith, Iryn and Catherine) - [Mobile Image](https://jjp9080.github.io/week08/mainpage.html)
 
 ##### Wednesday November 2
 * Intro to JavaScript
