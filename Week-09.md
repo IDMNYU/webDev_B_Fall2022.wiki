@@ -1,6 +1,7 @@
 ##### Monday October 31 🎃 🥸
 * net.art presentations 
 * Velvet Strike Group (Gian and Kaya) - [Velvet Strike](https://shugo0016.github.io/Classes/Intro_To_WebDev/Week8/index.html)
+* Nine Eyes of Google Street View (Kristoffer and Robert) - [Nine Eyes](https://kristoffergraae.github.io/Sub%20pages/index.html)
 
 ##### Wednesday November 2
 * Intro to JavaScript
