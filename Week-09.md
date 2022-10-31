@@ -4,6 +4,7 @@
 * Nine Eyes of Google Street View (Kristoffer and Robert) - [Nine Eyes](https://kristoffergraae.github.io/Sub%20pages/index.html)
 * I'm That Angel (Katrina and Sarah) - [Angel](https://katkrystal.github.io/week08/)
 * Mobile Image (Judith, Iryn and Catherine) - [Mobile Image](https://jjp9080.github.io/week08/mainpage.html)
+* Psycho Nymph Exile (Riola, Lizzie, Kiara) - [psycho nymph exile](https://lizziejengland.github.io/week8/index.html)
 
 ##### Wednesday November 2
 * Intro to JavaScript
