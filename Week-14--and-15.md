@@ -1,9 +1,8 @@
 ##### Monday December 5
 
-
 ##### Wednesday December 7
 
-##### Monday December 12
+##### Monday December 12 
+* In class user testing
 
-
-##### Wednesday December 14
+##### Final Projects due by: TBD
