@@ -1,4 +1,5 @@
 ##### Monday November 7
-
+* Intro to [THE DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
+* Exercise - the button
 
 ##### Wednesday November 9
