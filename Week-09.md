@@ -9,3 +9,6 @@
 
 ##### Wednesday November 2
 * Intro to JavaScript
+
+###### Assignment for Monday
+get a [p5.js sketch running in the browser](https://github.com/IDMNYU/webDev_B_Fall2022/tree/main/week09) post a link below:
