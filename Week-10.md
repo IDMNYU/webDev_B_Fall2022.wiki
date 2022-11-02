@@ -3,3 +3,7 @@
 * Exercise - the button
 
 ##### Wednesday November 9
+We will not meet formally but use the time to work with your partner on your button assignment
+
+##### Assignment for Tuesday
+Buttons!
