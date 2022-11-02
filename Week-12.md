@@ -1,5 +1,5 @@
 ##### Monday November 21
-* More Native ES6
+* Medium is the Massage Response site discussion
 
 ##### Wednesday November 23
 Fall Break - no class
