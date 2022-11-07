@@ -17,7 +17,7 @@ We will not meet formally but use the time to work with your partner on your but
 ##### Assignment for Monday
 Buttons!
 * Katrina and Sarah
-* lizzie and kiara - 
+* lizzie and kiara 
 * Robert and Miguel
 * Gian and Riola
 * Judith and Catherine 
