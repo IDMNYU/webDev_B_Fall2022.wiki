@@ -1,10 +1,11 @@
 ##### Monday December 5
-* 
+* Final Project Studio Day - no class
 
 ##### Wednesday December 7
-* Final Project Studio Day
+* In class user testing
 
 ##### Monday December 12 
-* In class user testing
+* final project presentations
+
 
 ##### Final Projects due by: TBD
