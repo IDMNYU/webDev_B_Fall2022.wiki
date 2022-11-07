@@ -1,6 +1,10 @@
 ##### Monday November 7
 * Intro to [THE DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
 * Exercise - the button
+  * Intro to Native EcmaScript (JavaScript)
+  * they style property object - on [MDN](https://developer.mozilla.org/en-US/docs/Web/API/ElementCSSInlineStyle/style)
+
+
 
 
 ##### Wednesday November 9
