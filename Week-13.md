@@ -2,3 +2,4 @@
 
 
 ##### Wednesday November 30
+* Final Project Proposal Presentation
