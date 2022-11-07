@@ -1,5 +1,5 @@
 ##### Monday December 5
-* Final Project Presentations
+* 
 
 ##### Wednesday December 7
 * Final Project Studio Day
