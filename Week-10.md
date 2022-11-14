@@ -17,7 +17,7 @@ We will not meet formally but use the time to work with your partner on your but
 ##### Assignment for Monday
 Buttons!
 * Katrina and Sarah [PARTY](https://ys4136.github.io/week11/index.html)
-* lizzie and kiara 
+* lizzie and kiara - [unicorn hunting](https://lizziejengland.github.io/week10/index.html)
 * Robert and Miguel [Bowser's Big Blast](https://mmaldonado03.github.io/Button/)
 * Tiya and Aislynn [Snowman](https://helloteeyah.github.io/week10/index.html)
 * Gian and Riola [Dress-Up Game](https://kind-boatneck-meerkat.glitch.me/)
