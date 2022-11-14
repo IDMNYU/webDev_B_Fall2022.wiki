@@ -23,4 +23,4 @@ Buttons!
 * Gian and Riola [Dress-Up Game](https://kind-boatneck-meerkat.glitch.me/)
 * Judith and Catherine - [Music Player](https://ziqian-zhang.github.io/week10/week10.html)
 * Micah and Iryn - [Button](https://mr5354.github.io/js_button/index.html)
-* Kaya - [Button] (https://shugo0016.github.io/Classes/Intro_To_WebDev/week10/index.html)
+* Kaya - [Button](https://shugo0016.github.io/Classes/Intro_To_WebDev/week10/index.html)
