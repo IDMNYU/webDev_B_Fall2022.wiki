@@ -19,6 +19,7 @@ Buttons!
 * Katrina and Sarah [PARTY](https://ys4136.github.io/week11/index.html)
 * lizzie and kiara 
 * Robert and Miguel [Bowser's Big Blast](https://mmaldonado03.github.io/Button/)
+* Tiya and Aislynn [Snowman](https://helloteeyah.github.io/week10/index.html)
 * Gian and Riola [Dress-Up Game](https://kind-boatneck-meerkat.glitch.me/)
 * Judith and Catherine - [Music Player](https://ziqian-zhang.github.io/week10/week10.html)
 * Micah and Iryn - [Button](https://mr5354.github.io/js_button/index.html)
