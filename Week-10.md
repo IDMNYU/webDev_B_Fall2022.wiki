@@ -19,7 +19,7 @@ Buttons!
 * Katrina and Sarah
 * lizzie and kiara 
 * Robert and Miguel
-* Gian and Riola
+* Gian and Riola [Dress-Up Game](https://kind-boatneck-meerkat.glitch.me/)
 * Judith and Catherine 
 * Micah and Iryn
 * Kaya 
