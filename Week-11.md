@@ -4,7 +4,7 @@
 * intro to medium is the message
 
 ##### Wednesday November 16
-* Medium is the Message studio time!
+* Medium is the Message studio time! We will not meet formally. 
 
 ##### Assignment:
 Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work [here]() by the start of class. 
