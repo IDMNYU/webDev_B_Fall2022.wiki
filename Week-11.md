@@ -12,3 +12,4 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * Kristoffer: [The Medium is the Massage](https://KristofferGraae.github.io/Sub%20pages/TheMediumIsTheMassage2.html)
 * Tiya: [The Medium is the Massage](https://helloteeyah.github.io/week11/index.html)
 * Kaya: [The Medium](https://shugo0016.github.io/Classes/Intro_To_WebDev/Week11/)
+* LIzzie: [medium](https://lizziejengland.github.io/week11/index.html)
