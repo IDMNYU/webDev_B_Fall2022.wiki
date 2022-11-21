@@ -26,4 +26,4 @@ get a [p5.js sketch running in the browser](https://github.com/IDMNYU/webDev_B_F
 * Gian: [p5 sketch](https://gianmp22.github.io/Test.JS/)
 * Iryn: [p5 sketch](https://irynabidel.github.io/week10java.html)
 * Kiara: [p5 sketch](https://kiarajl.github.io/week9/index9.html)
-* Kristoffer: [p5 sketch](https://KristofferGraae.github.io/Sub%20pages/mySketch.html
+* Kristoffer: [p5 sketch](https://KristofferGraae.github.io/Sub%20pages/mySketch.html)
