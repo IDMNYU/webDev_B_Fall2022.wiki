@@ -16,4 +16,4 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * Sarah:[The Medium is the Message](https://ys4136.github.io/week11/index.html)
 * Aislynn:[The Medium is the Message](https://aislynnLi.github.io/week11/week11.html)
 * Iryn[The Medium is the Message](https://irynabidel.github.io/MTM.html?)
-* Katrina: [Medium](https://katkrystal.github.io/week11/)
+* Katrina: [Medium](https://katkrystal.github.io/week10/)
