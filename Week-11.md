@@ -9,4 +9,4 @@
 ##### Assignment:
 Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work [here]() by the start of class. 
 
-Kristoffer: [The Medium is the Massage](https:KristofferGraae.github.io)
+Kristoffer: [The Medium is the Massage](https://KristofferGraae.github.io/Sub%20pages/TheMediumIsTheMassage2.html)
