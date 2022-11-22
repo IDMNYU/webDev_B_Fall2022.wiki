@@ -18,3 +18,4 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * Iryn[The Medium is the Message](https://irynabidel.github.io/MTM.html?)
 * Katrina: [Medium](https://katkrystal.github.io/week11/)
 * Micah: [The Medium is the Massage](https://mr5354.github.io/medium_massage/index.html)
+* Kiara: [medium](https://kiarajl.github.io/week11fr/index.html)
