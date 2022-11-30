@@ -9,3 +9,4 @@
 * Lizzie: [final proj slides](https://docs.google.com/presentation/d/1WZbQPON1g9wGCbA5WJ-ce43h4t5CyhuxT71GRqetCKw/edit?usp=sharing)
 * Kiara: [final](https://docs.google.com/presentation/d/1wZdFxJX8n4PeK7ktdTBIadZ7iPGMA5YyK4Pgr7GZvO0/edit?usp=sharing)
 * Micah: [final](https://docs.google.com/presentation/d/19sV3Cz9MENE1tgQkIEYW_UQ4rOTAiROUOK3RgayV-qc/edit?usp=sharing)
+* Aislynn: [final](https://aislynnli.github.io/proposal/proposal.html)
