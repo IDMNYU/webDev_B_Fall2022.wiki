@@ -12,3 +12,4 @@
 * Aislynn: [final](https://aislynnli.github.io/proposal/proposal.html)
 * Judith: [final](https://docs.google.com/presentation/d/1GjkKaLk5LXklmICoOvxhdZ2OgZ82qfjXY3SMutZ_yqs/edit?usp=sharing)
 * Robert: [Final Proposal](https://docs.google.com/presentation/d/1oWhP4WjZWRQnICbyaTBOkQkbR4pPJe37peoydKYVQ2A/edit?usp=sharing)
+* Catherine and Tiya: [Final Proposal](https://docs.google.com/presentation/d/1LPVkep3sYbPaVGVGjkfZHGEtnJHOpg5Yt6e6LAKJKEg/edit?usp=sharing)
