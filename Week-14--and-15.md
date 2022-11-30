@@ -1,11 +1,23 @@
 ##### Monday December 5
 * Final Project Studio Day - no class
 
+###### Final Project Deliverables: 
+* Come to class on Wed with a prototype of your final project prepared to user test with your peers. 
+* [Documentation site](https://guides.lib.berkeley.edu/how-to-write-good-documentation):
+  * you must document your final project process starting with last week's presentation. This can be a website or some sort of slide deck but must be live and the link will be due at the same time as the project itself. 
+  * you should take screenshots or recordings during your process, take notes on the feedback you got on yr presentations and user testing, [gists](https://gist.github.com/), links to resources, etc. etc. Think of it as the story of yr process: conceptual, design strategy and of course the technical - bc [entropy](https://github.com/IDMNYU/webDev_B_Fall2022/blob/main/week14/smallFix.jpg?raw=true)
+
+* Project itself:
+  * HTML, responsive CSS + JavaScript 
+  * Comments in code including links to resources you researched 
+
+
 ##### Wednesday December 7
-* In class user testing
+* In class user testing (this is **mandatory** and will also be fun)
 
 ##### Monday December 12 
 * final project presentations
 
 
-##### Final Projects due by: TBD
+##### Final Project + Documentation due by: Friday December 16th at 11:59pm
+please post links tbd
