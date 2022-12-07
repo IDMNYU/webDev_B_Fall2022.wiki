@@ -18,6 +18,7 @@
 * Lizzie [prototype](https://lizziejengland.github.io/final/index.html)
 * Sarah&Katrina [fish game](https://extreme-chlorinated-hearing.glitch.me/)
 * Kristoffer: [Mario game](https://KristofferGraae.github.io/Sub%20pages/final2.html)
+* Gian [Dyslexic Text](https://gianmp22.github.io/DyslexicText/)
 
 ##### Monday December 12 
 * final project presentations
