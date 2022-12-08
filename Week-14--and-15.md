@@ -26,5 +26,4 @@
 * final project presentations
 
 
-##### Final Project + Documentation due by: Friday December 16th at 11:59pm
-please post links tbd
+[##### Final Project + Documentation due by: Friday December 16th at 11:59pm](https://github.com/IDMNYU/webDev_B_Fall2022/wiki/*-Final-Projects) <--- post links here
