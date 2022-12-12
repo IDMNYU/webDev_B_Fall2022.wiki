@@ -28,6 +28,7 @@
 * Kaya: [Sports Api Site](https://shugo0016.github.io/Classes/Intro_To_WebDev/Week14/)
 * Catherine and Tiya: [Final Project](https://helloteeyah.github.io/final_project/index.html)
 * Iryn: [Gardening Game](https://irynabidel.github.io/FINAL/index.html)
+* Aislynn: [Chinese Keyboard](https://aislynnli.github.io/final_project/final.html)
 
 
 [##### Final Project + Documentation due by: Friday December 16th at 11:59pm](https://github.com/IDMNYU/webDev_B_Fall2022/wiki/*-Final-Projects) <--- post links here
