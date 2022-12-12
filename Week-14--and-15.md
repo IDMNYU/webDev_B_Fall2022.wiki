@@ -36,5 +36,6 @@
 * Kiara: [warm arteries](https://kiarajl.github.io/warmarteries/index.html)
 * Sarah & Katrina [Final Project](https://extreme-chlorinated-hearing.glitch.me/)
 * Micah [Final Project](https://mr5354.github.io/marine_life/index.html)
+* Riola [Final Project](https://ri0la.github.io./Final/)
 
 [##### Final Project + Documentation due by: Friday December 16th at 11:59pm](https://github.com/IDMNYU/webDev_B_Fall2022/wiki/*-Final-Projects) <--- post links here
