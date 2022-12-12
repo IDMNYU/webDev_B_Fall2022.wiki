@@ -33,5 +33,6 @@
 * Gian: [Dyslexic Text](https://gianmp22.github.io/DyslexicText/index.html)
 * Lizzie [final proj: collage maker](https://lizziejengland.github.io/final/index.html) & [documentation](https://lizziejengland.github.io/finaldocumentation/index.html)
 * Miguel [Final Project](https://mmaldonado03.github.io/Final/%C3%ADndice.html) & [Documentation](https://docs.google.com/presentation/d/1ogk2Fi8oBamYYuJovbSc1nvyttH9WgSYyExl33ufv14/edit?usp=sharing)
+* Kiara: [warm arteries](https://kiarajl.github.io/warmarteries/index.html)
 
 [##### Final Project + Documentation due by: Friday December 16th at 11:59pm](https://github.com/IDMNYU/webDev_B_Fall2022/wiki/*-Final-Projects) <--- post links here
