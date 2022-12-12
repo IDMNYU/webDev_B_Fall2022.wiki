@@ -27,7 +27,7 @@
 * Kristoffer: [Mario Game](https://KristofferGraae.github.io/Sub%20pages/finalproject.html)
 * Kaya: [Sports Api Site](https://shugo0016.github.io/Classes/Intro_To_WebDev/Week14/)
 * Catherine and Tiya: [Final Project](https://helloteeyah.github.io/final_project/index.html)
-* Iryn: [Gardening Game](https://irynabidel.github.io/FINAL/index.html)
+* Iryn: [Gardening Game](https://irynabidel.github.io/FINAL/index.html) & [Presentation](https://docs.google.com/presentation/d/1pgqMu2Pr6OkeX7zvlRv3oLbs7NGl59nsplw0JzwmlLE/edit?usp=sharing)
 * Aislynn: [Chinese Keyboard](https://aislynnli.github.io/final_project/final.html)
 * Robert: [GAU-8](https://docs.google.com/presentation/d/1oWhP4WjZWRQnICbyaTBOkQkbR4pPJe37peoydKYVQ2A/edit?usp=sharing)
 * Gian: [Dyslexic Text](https://gianmp22.github.io/DyslexicText/index.html)
