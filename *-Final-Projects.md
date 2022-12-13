@@ -6,4 +6,4 @@
 * Kaya [Final, Sports Api](https://shugo0016.github.io/Classes/Intro_To_WebDev/Week14/)
 * Riola [Final Project: Blog](https://ri0la.github.io./Final/)
 * Kiara [final project](https://kiarajl.github.io/warmarteries/index.html), [documentation](https://kiarajl.github.io/finaldocumentation/index.html)
-* Kristoffer: [Mario Game](https://KristofferGraae.github.io/Sub%20pages/finalproject.html), [Documentation](https://KristofferGraae.github.io/Sub%20pages/finalDoc.html)
+* Kristoffer: [Final Project](https://KristofferGraae.github.io/Sub%20pages/finalproject.html), [Documentation](https://KristofferGraae.github.io/Sub%20pages/finalDoc.html)
