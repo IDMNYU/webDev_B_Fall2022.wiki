@@ -1,6 +1,6 @@
 
 Class participants in alphabetical order by last name:
-* Iryn 🦖 [my site](https://irynabidel.github.io/)
+* Iryn 🦖 [my site](https://irynabidel/irynabidel.github.io/frontpage.html)
 * Lizzie 🐇 -[my site](https://lizziejengland.github.io/)
 * Kaya 🐧 - [my site](http://Shugo0016.github.io)
 * Daniel  📦 - [my site](https://danieljiang-blog.github.io/Daniel-Jiang-s-github-page/)
