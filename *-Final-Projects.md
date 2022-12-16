@@ -7,4 +7,4 @@
 * Riola [Final Project: Blog](https://ri0la.github.io./Final/)
 * Kiara [final project](https://kiarajl.github.io/warmarteries/index.html), [documentation](https://kiarajl.github.io/finaldocumentation/index.html)
 * Kristoffer: [Final Project](https://KristofferGraae.github.io/Sub%20pages/finalproject.html), [Documentation](https://KristofferGraae.github.io/Sub%20pages/finalDoc.html)
-* Iryn [Custom Garden Game] (https://irynabidel.github.io/FINAL/index.html) & [documentation] (https://irynabidel.github.io/)
+* Iryn [Custom Garden Game](https://irynabidel.github.io/FINAL/index.html) & [documentation] (https://irynabidel.github.io/)
