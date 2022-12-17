@@ -8,4 +8,4 @@
 * Kiara [final project](https://kiarajl.github.io/warmarteries/index.html), [documentation](https://kiarajl.github.io/finaldocumentation/index.html)
 * Kristoffer: [Final Project](https://KristofferGraae.github.io/Sub%20pages/finalproject.html), [Documentation](https://KristofferGraae.github.io/Sub%20pages/finalDoc.html)
 * Iryn [Custom Garden Game](https://irynabidel.github.io/FINAL/index.html) & [documentation](https://irynabidel.github.io/FinalDeliverables.pdf)
-* Aislynn [Chinese Keyboard](https://aislynnli.github.io/final_project/final.html) & [Documentation](https://aislynnli.github.io/documentation/dacumentation.html)
+* Aislynn [Chinese Keyboard](https://aislynnli.github.io/final_project/final.html) & [Documentation](https://aislynnli.github.io/final_project/dacumentation.html)
