@@ -9,4 +9,4 @@
 * Kristoffer: [Final Project](https://KristofferGraae.github.io/Sub%20pages/finalproject.html), [Documentation](https://KristofferGraae.github.io/Sub%20pages/finalDoc.html)
 * Iryn [Custom Garden Game](https://irynabidel.github.io/FINAL/index.html) & [documentation](https://irynabidel.github.io/FinalDeliverables.pdf)
 * Aislynn [Chinese Keyboard](https://aislynnli.github.io/final_project/final.html) & [Documentation](https://aislynnli.github.io/final_project/documentation.html)
-* Judith [Documentation](https://docs.google.com/presentation/d/1GjkKaLk5LXklmICoOvxhdZ2OgZ82qfjXY3SMutZ_yqs/edit?usp=sharing)
+* Judith [Final Project](https://jjp9080.github.io/finalproject/mainpage.html) [Documentation](https://docs.google.com/presentation/d/1GjkKaLk5LXklmICoOvxhdZ2OgZ82qfjXY3SMutZ_yqs/edit?usp=sharing)
